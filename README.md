@@ -1,17 +1,9 @@
-# Cześć, jestem Adam Kruzel 👋
+# Hand Pitch App
 
-Informatyk. Tworzę czytelne oprogramowanie i proste interfejsy, od narzędzi CLI po aplikacje webowe.
+Aplikacja sterująca wysokością dźwięku gestami dłoni wykrywanymi przez kamerę.
 
-🌐 Portfolio: https://portfolio-topaz-tau-r96mqwb7gc.vercel.app
+Kamera śledzi dłoń w czasie rzeczywistym (MediaPipe Hands, OpenCV), a położenie i gesty dłoni są zamieniane na wysokość dźwięku. Dźwięk jest generowany i przetwarzany na żywo.
 
-## Wybrane projekty
+Technologie: Python, OpenCV, MediaPipe, NumPy, librosa, sounddevice, pedalboard.
 
-- 🤖 [Jarvis](https://github.com/adas2401/jarvis) — asystent głosowy na macOS z Whisperem i lokalnym LLM
-- 🌐 [Network Monitor](https://github.com/adas2401/network-monitor) — monitorowanie hostów w podsieci, Python CLI
-- 🎫 [System Helpdesk](https://github.com/adas2401/helpdesk-system) — system zgłoszeń, PHP 8 i MySQL
-- 🏧 [Symulator Bankomatu](https://github.com/adas2401/symulator-bankomatu) — C++20, SOLID, wzorzec State
-- ✋ [Hand Pitch App](https://github.com/adas2401/hand-pitch-app) — sterowanie dźwiękiem gestami dłoni
-
-## Technologie
-
-Python · C++ · PHP · TypeScript · React · MySQL · SQLite · Git · Node.js
+Uruchomienie: utwórz środowisko .venv, zainstaluj zależności z requirements.txt i uruchom python main.py.
